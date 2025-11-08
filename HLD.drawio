@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0" version="26.0.2">
+  <diagram name="Страница — 1" id="HEbhZxmn0jZKEXAVKovF">
+    <mxGraphModel dx="1034" dy="414" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zp6V44xRTh8RYqDCBASs-1" value="User" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="40" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-2" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="254.5" y="180" as="sourcePoint" />
+            <mxPoint x="254.5" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="254.5" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-3" value="&lt;div&gt;Frontend UI&lt;/div&gt;&lt;div&gt;(React + TypeScript)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="195" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-4" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="zp6V44xRTh8RYqDCBASs-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="310" as="sourcePoint" />
+            <mxPoint x="255" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-5" value="&lt;div&gt;Backend API&lt;/div&gt;&lt;div&gt;(Node.js + Express)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="195" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="zp6V44xRTh8RYqDCBASs-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="420" as="sourcePoint" />
+            <mxPoint x="255" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-7" value="&lt;div&gt;PostgreSQL&lt;/div&gt;&lt;div&gt;(Database)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="195" y="420" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-8" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="zp6V44xRTh8RYqDCBASs-7" target="zp6V44xRTh8RYqDCBASs-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="550" as="sourcePoint" />
+            <mxPoint x="255" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-9" value="&lt;div&gt;Email Notification&lt;/div&gt;&lt;div&gt;(Python + SMTP)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="195" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="zp6V44xRTh8RYqDCBASs-9" target="zp6V44xRTh8RYqDCBASs-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="660" as="sourcePoint" />
+            <mxPoint x="255" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-11" value="Task Scheduler (CronJob)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="195" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-12" value="&lt;div&gt;RabbitMQ&lt;/div&gt;&lt;div&gt;(Message Queue)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="420" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-14" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="zp6V44xRTh8RYqDCBASs-5" target="zp6V44xRTh8RYqDCBASs-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="390" as="sourcePoint" />
+            <mxPoint x="460" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zp6V44xRTh8RYqDCBASs-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="zp6V44xRTh8RYqDCBASs-12" target="zp6V44xRTh8RYqDCBASs-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="460" y="550" as="sourcePoint" />
+            <mxPoint x="510" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
